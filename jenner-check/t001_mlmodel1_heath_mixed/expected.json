@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T11:59:00Z",
+  "_captured_run_id": "r_571e770172564688bae45a7fb765afe1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 16 rows from DATALINES.",
+    "NOTE: Table work.filter created.",
+    "NOTE: PROC MIXED data=WORK.WIDE",
+    "NOTE: Estimation method: REML (reml=True)",
+    "NOTE: PROC MIXED ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

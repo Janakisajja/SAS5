@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_mlmodel1_heath_mixed",
+  "source_file": "MLmodel1.sas",
+  "source_blob_sha": "63d07275789ecd2fe48596a08506b2f2f8015292",
+  "source_commit": "15cb9d88cac4cab55fe14e47f87a04737d1f6717",
+  "notes": "Repo's core mixed-effects model (heathland drought/N-fertilization treatment effects on shoot growth): the treatment recode into Drought/N_Fert factors and the 'Mixed model covering one year alone' PROC MIXED step run unmodified. Substituted an inline DATALINES sample (16 rows, all 4 treatment levels x 2 sites x 2 blocks) for the original FILESRVC/Excel import of Heath data.xlsx, drawn from the same values as that workbook. Dropped the undefined %deltable(table=work.import) macro call (author's personal macro library, not in this repo) and the trailing SAS Model Studio node stub (references undefined macro vars &dm_data / %dm_dec_target, not runnable code)."
+}
