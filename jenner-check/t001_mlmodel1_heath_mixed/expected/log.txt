@@ -1,0 +1,50 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA WORK.import
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote WORK.import (16 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA WORK.import
+
+
+NOTE: Read 16 rows from WORK.import.
+NOTE: Wrote WORK.import (16 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table work.filter created.
+NOTE: PROC SQL statement used.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: DATA work.wide
+
+
+NOTE: Read 16 rows from work.filter.
+NOTE: Wrote work.wide (16 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.wide
+
+NOTE: PROC PRINT completed: 16 observations printed, 6 variables
+NOTE: PROC MIXED data=WORK.WIDE
+
+NOTE: PROC MIXED: using Python wrapper (mixed_renderer.py).
+NOTE: PROC MIXED results written to: ./ods_output/mixed_results.spec.json
+NOTE: Formula: shoot_cm_2009 ~ C(Drought) + C(N_Fert) + C(Drought):C(N_Fert)
+NOTE: Group variable: heathland_site
+NOTE: Estimation method: REML (reml=True)
+NOTE: <jenner-runtime>: RuntimeWarning: invalid value encountered in sqrt
+NOTE:   return np.sqrt(np.diag(self.cov_params())[0:p])
+NOTE: Results written to: ./ods_output/mixed_results.json
+NOTE: ODS plot written: mixed_residualpanel_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: mixed_residualpanel_residual_histogram_panel.spec.json
+NOTE: ODS plot written: mixed_residualpanel_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: mixed_residualpanel_qq_plot.spec.json
+NOTE: ODS plot written: mixed_diagnostics.spec.json
+NOTE: PROC MIXED ODS Graphics generated.

@@ -1,0 +1,84 @@
+                                            Recoded Drought / N_Fert factors
+
+  Obs   heathland_site  treatment  block  shoot_cm_2009   Drought    N_Fert
+    1  Lueneburg Heath  Control        1           2.89  NoDrough  No_N_Fer
+    2  Nemitz Heath     Control        1           3.09  NoDrough  No_N_Fer
+    3  Lueneburg Heath  D              1           3.04  Drought   No_N_Fer
+    4  Nemitz Heath     D              1           3.27  Drought   No_N_Fer
+    5  Lueneburg Heath  N              1           2.32  NoDrough  N_Fert
+    6  Nemitz Heath     N              1           4.95  NoDrough  N_Fert
+    7  Lueneburg Heath  D+N            1           2.15  Drought   N_Fert
+    8  Nemitz Heath     D+N            1           3.91  Drought   N_Fert
+    9  Lueneburg Heath  Control        2           2.68  NoDrough  No_N_Fer
+   10  Nemitz Heath     Control        2           3.95  NoDrough  No_N_Fer
+   11  Lueneburg Heath  D              2            3.7  Drought   No_N_Fer
+   12  Nemitz Heath     D              2           4.08  Drought   No_N_Fer
+   13  Lueneburg Heath  N              2           3.73  NoDrough  N_Fert
+   14  Nemitz Heath     N              2           5.74  NoDrough  N_Fert
+   15  Lueneburg Heath  D+N            2           2.37  Drought   N_Fert
+   16  Nemitz Heath     D+N            2           3.55  Drought   N_Fert
+
+                                            Recoded Drought / N_Fert factors
+
+          The Mixed Procedure          
+           Model Information           
+
+Data Set                      WORK.WIDE
+Dependent Variable        shoot_cm_2009
+Covariance Structure                 VC
+Estimation Method                  REML
+Residual Variance Method        Profile
+Fixed Effects SE Method     Model-Based
+Plots Requested           residualPanel
+
+               Class Level Information                
+
+Class             Levels  Values                      
+--------------  --------  ----------------------------
+heathland_site         2  Lueneburg Heath Nemitz Heath
+treatment              4  Control D D+N N             
+Drought                2  Drought NoDrough            
+block                  2  1 2                         
+N_Fert                 2  N_Fert No_N_Fer             
+
+          Dimensions           
+
+Covariance Parameters         4
+Columns in X                  4
+Subjects                      2
+Max Obs per Subject           8
+
+         Number of Observations          
+
+Number of Observations Read            16
+Number of Observations Used            16
+Number of Observations Not Used         0
+
+                                               Convergence criteria met.
+
+
+          Covariance Parameter Estimates          
+
+Cov Parm                  Subject         Estimate
+------------------------  --------------  --------
+Intercept                 heathland_site    0.6870
+Cov(Group,C(block)[T.2])  heathland_site    0.2279
+C(block)[T.2]             heathland_site    0.0756
+Residual                                    0.3977
+
+            Type 3 Tests of Fixed Effects             
+
+Effect            Num DF    Den DF   F Value    Pr > F
+--------------  --------  --------  --------  --------
+Drought                1      13.0      1.69    0.2161
+N_Fert                 1      13.0      0.64    0.4376
+Drought*N_Fert         1      13.0      6.12    0.0279
+
+          Fit Statistics          
+
+Statistic                    Value
+------------------------  --------
+-2 Res Log Likelihood      31.8609
+AIC (Smaller is Better)    39.8609
+AICC (Smaller is Better)   45.5752
+BIC (Smaller is Better)    42.9513
